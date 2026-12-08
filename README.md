@@ -1,17 +1,16 @@
-# first_app
+# Dice Roller
 
-A new Flutter project.
+A small Flutter app that rolls a die when you tap a button.
 
-## Getting Started
+I built this while following a Flutter course. I'm keeping it here so I can look back later and see how much I've learned since making it.
 
-This project is a starting point for a Flutter application.
+This project gave me some practice with handling button taps, generating a random number in Dart, and updating the dice image with `setState()`.
 
-A few resources to get you started if this is your first Flutter project:
+## Run it locally
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+With Flutter installed, open the project folder and run:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
